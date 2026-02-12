@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Bein Sports 1 AR",
+    "url": "http://ultav3.me/play/live.php?mac=00:1a:79:6f:9f:25&stream=2&extension=m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/BeIN_Sports_1_Premium_logo.svg/800px-BeIN_Sports_1_Premium_logo.svg.png",
+    "language": "AR",
+    "category": "Sports"
+  },
+  {
+    "title": "Bein Sports 2 AR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/BeIN_Sports_2_logo.svg/800px-BeIN_Sports_2_logo.svg.png",
+    "language": "AR",
+    "category": "Sports"
+  },
+  {
+    "title": "Bein Sports 3 FR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/BeIN_Sports_3_logo.svg/800px-BeIN_Sports_3_logo.svg.png",
+    "language": "FR",
+    "category": "Sports"
+  },
+  {
+    "title": "Canal+ Sport FR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Canal%2B_Sport_logo_2013.svg/1200px-Canal%2B_Sport_logo_2013.svg.png",
+    "language": "FR",
+    "category": "Sports"
+  },
+  {
+    "title": "RMC Sport 1 FR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/RMC_Sport_1.svg/1200px-RMC_Sport_1.svg.png",
+    "language": "FR",
+    "category": "Sports"
+  },
+  {
+    "title": "RMC Sport 2 FR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/RMC_Sport_2_logo.svg/800px-RMC_Sport_2_logo.svg.png",
+    "language": "FR",
+    "category": "Sports"
+  },
+  {
+    "title": "Al Jazeera AR",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/1200px-Aljazeera_eng.svg.png",
+    "language": "AR",
+    "category": "News"
+  },
+  {
+    "title": "Sky Sports Main Event EN",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Sky_Sports_Main_Event.svg/1200px-Sky_Sports_Main_Event.svg.png",
+    "language": "EN",
+    "category": "Sports"
+  }
+]
